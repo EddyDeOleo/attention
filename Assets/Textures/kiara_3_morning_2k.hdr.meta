@@ -1,0 +1,19 @@
+- !<AssetImportMetadata/0071fcad-71f9-4a28-997f-16a9653f5c23>
+  ImportedAssetIds:
+    Diffuse: !<reference> 8340abc7-f3a1-45f1-80d4-aca2f2bafc58
+    Specular: !<reference> 79efff9a-7458-4c4c-9086-aab5ae2dced1
+  ImporterName: EnvmapTextureImporter
+  PrimaryAsset: !<reference> 00000000-0000-0000-0000-000000000000
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<EnvmapImporterSettings>
+    ImageQuality: Normal
+    SpecularImageResolution: Medium
+    SampleCountMultiplier: 1.000000
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

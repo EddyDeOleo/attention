@@ -1,0 +1,64 @@
+- !<AssetImportMetadata/49c0b00a-244c-4e4e-9534-699b3255f3fe>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> bea7ec66-f744-4bcf-9846-a64b4202b40a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> bea7ec66-f744-4bcf-9846-a64b4202b40a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 55e693b9-3423-4a59-9e10-49b902ae3c48
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/55e693b9-3423-4a59-9e10-49b902ae3c48>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: ab5cc1a2-3e51-41a4-b325-ea14a3d211e5
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    anthemDurationSec: false
+    cafeteriaCueGroup: false
+    flagpoleAnchor: false
+    haloGroup: false
+    kinderCueGroup: false
+    teacherCardCafeteria: false
+    teacherCardCourtyard: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - flagpoleAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      haloGroup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      kinderCueGroup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cafeteriaCueGroup: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      teacherCardCourtyard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      teacherCardCafeteria: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      anthemDurationSec: !<float> 20.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject flagpoleAnchor {"hint":"FlagpoleAnchor root (halo world target is HaloGroup)"}'
+    - '// @input SceneObject haloGroup {"hint":"HaloGroup at y=150 on the pole; children HaloRing/ProgressArc/caps"}'
+    - '// @input SceneObject kinderCueGroup {"hint":"KinderCueGroup (ring + panel) above the desk"}'
+    - '// @input SceneObject cafeteriaCueGroup {"hint":"CafeteriaCueGroup with ChipEat/ChipWipe/ChipClear + texts"}'
+    - '// @input SceneObject teacherCardCourtyard {"hint":"TeacherCardCourtyard speech card above courtyard teacher"}'
+    - '// @input SceneObject teacherCardCafeteria {"hint":"TeacherCardCafeteria speech card above cafeteria teacher"}'
+    - '// @input float anthemDurationSec = 20 {"hint":"Anthem arc duration in seconds (brief default 20)"}'
