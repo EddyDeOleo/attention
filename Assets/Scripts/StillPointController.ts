@@ -178,7 +178,7 @@ export class StillPointController extends BaseScriptComponent {
   private cafeTeacherCooldownUntil: number = 0
   private courtyardTeacherMain: SceneObject | null = null
   private cafeteriaTeacherMain: SceneObject | null = null
-  private courtyardHeadDelta: vec3 = new vec3(0, 160, 800)
+  private courtyardHeadDelta: vec3 = new vec3(0, 160, 0)
   private cafeteriaHeadDelta: vec3 = new vec3(0, 152, 0)
 
   onAwake(): void {
@@ -503,7 +503,7 @@ export class StillPointController extends BaseScriptComponent {
 
   private wireTeachers(): void {
     // headDelta: GLB part origins sit at template origins, not at the visible
-    // body. Courtyard teacher origin is 800 cm north of the visible feet.
+    // body. Current GLB export places both teacher origins at their feet.
     const specs: {
       names: string[]
       card: SceneObject
@@ -514,7 +514,7 @@ export class StillPointController extends BaseScriptComponent {
         names: ["Teacher", "Teacher.001", "Teacher.002", "Teacher.003"],
         card: this.teacherCardCourtyard,
         id: "courtyard",
-        headDelta: new vec3(0, 160, 800),
+        headDelta: new vec3(0, 160, 0),
       },
       {
         names: [
