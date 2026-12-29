@@ -178,6 +178,11 @@ export class StillPointController extends BaseScriptComponent {
   private cafeTeacherCooldownUntil: number = 0
   private courtyardTeacherMain: SceneObject | null = null
   private cafeteriaTeacherMain: SceneObject | null = null
+  private courtyardHeadAnchor: SceneObject | null = null
+  private cafeteriaHeadAnchor: SceneObject | null = null
+  private courtyardPlayer: AnimationPlayer | null = null
+  private cafeteriaPlayer: AnimationPlayer | null = null
+  private seatedPlayers: AnimationPlayer[] = []
   private courtyardHeadDelta: vec3 = new vec3(0, 160, 0)
   private cafeteriaHeadDelta: vec3 = new vec3(0, 152, 0)
 
@@ -277,6 +282,7 @@ export class StillPointController extends BaseScriptComponent {
     this.buildStaticRings()
     this.wirePads()
     this.wireTeachers()
+    this.setupCharacterAnimations()
     this.applyModeVisibility()
     this.haloGroup.enabled = false
     this.log(
@@ -542,9 +548,13 @@ export class StillPointController extends BaseScriptComponent {
       }
       if (spec.id === "courtyard") {
         this.courtyardTeacherMain = main
+        this.courtyardHeadAnchor =
+          findInScene("Teacher_Armature") ?? main
         this.courtyardHeadDelta = spec.headDelta
       } else {
         this.cafeteriaTeacherMain = main
+        this.cafeteriaHeadAnchor =
+          findInScene("Cafeteria_Teacher_Armature") ?? main
         this.cafeteriaHeadDelta = spec.headDelta
       }
       if (spec.card) spec.card.enabled = false
@@ -579,12 +589,80 @@ export class StillPointController extends BaseScriptComponent {
     }
   }
 
+  private findAnimPlayer(obj: SceneObject | null): AnimationPlayer | null {
+    let cur: SceneObject | null = obj
+    for (let depth = 0; cur && depth < 8; depth++) {
+      const p = cur.getComponent("Component.AnimationPlayer") as AnimationPlayer
+      if (p) return p
+      cur = cur.getParent()
+    }
+    return null
+  }
+
+  private findClipName(player: AnimationPlayer, prefix: string): string | null {
+    const clips = player.clips
+    for (let i = 0; i < clips.length; i++) {
+      if (clips[i].name.indexOf(prefix) >= 0) return clips[i].name
+    }
+    return null
+  }
+
+  private setAnim(player: AnimationPlayer | null, clipPrefix: string): void {
+    if (!player) return
+    const target = this.findClipName(player, clipPrefix)
+    if (!target) return
+    const clips = player.clips
+    for (let i = 0; i < clips.length; i++) {
+      const c = clips[i]
+      try {
+        c.playbackMode = PlaybackMode.Loop
+      } catch (e) { /* default is Loop */ }
+      if (c.name !== target && player.getClipIsPlaying(c.name)) {
+        player.stopClip(c.name)
+      }
+    }
+    player.playClip(target)
+  }
+
+  private setupCharacterAnimations(): void {
+    this.courtyardPlayer = this.findAnimPlayer(this.courtyardTeacherMain)
+    this.cafeteriaPlayer = this.findAnimPlayer(this.cafeteriaTeacherMain)
+    const seatedNames = [
+      "Cafeteria_Student_S1",
+      "Cafeteria_Student_S2",
+      "Cafeteria_Student_S3",
+    ]
+    this.seatedPlayers = []
+    for (let i = 0; i < seatedNames.length; i++) {
+      const main = findInScene(seatedNames[i])
+      const p = this.findAnimPlayer(main)
+      if (p) this.seatedPlayers.push(p)
+    }
+    if (this.courtyardPlayer) this.setAnim(this.courtyardPlayer, "Idle")
+    if (this.cafeteriaPlayer) this.setAnim(this.cafeteriaPlayer, "Idle")
+    for (let i = 0; i < this.seatedPlayers.length; i++) {
+      this.setAnim(this.seatedPlayers[i], "Eat")
+    }
+    const nc = (p: AnimationPlayer | null) =>
+      p ? p.clips.length : 0
+    this.log(
+      "anim players courtyard=" + (this.courtyardPlayer ? "ok" : "missing") +
+      " cafeteria=" + (this.cafeteriaPlayer ? "ok" : "missing") +
+      " seated=" + this.seatedPlayers.length +
+      " clips=" + nc(this.courtyardPlayer) + "/" + nc(this.cafeteriaPlayer),
+    )
+  }
+
   speakHook(text: string): void {
     // Extension point: wire a TTS voice or audio clip here for spoken prompts.
     this.log("TTS hook: " + text)
   }
 
   interactTeacher(id: string): void {
+    this.setAnim(
+      id === "courtyard" ? this.courtyardPlayer : this.cafeteriaPlayer,
+      "Talk",
+    )
     if (id === "courtyard") {
       if (this.teacherCardCourtyard) {
         this.teacherCardCourtyard.enabled = true
@@ -628,6 +706,7 @@ export class StillPointController extends BaseScriptComponent {
     ) {
       this.teacherCardCourtyard.enabled = false
       this.teacherCardHideAt = -1
+      this.setAnim(this.courtyardPlayer, "Idle")
     }
     if (
       this.teacherCardCafeteria &&
@@ -637,6 +716,7 @@ export class StillPointController extends BaseScriptComponent {
     ) {
       this.teacherCardCafeteria.enabled = false
       this.cafeCardHideAt = -1
+      this.setAnim(this.cafeteriaPlayer, "Idle")
     }
     const cam = this.getCamera()
     if (cam) {
@@ -669,14 +749,14 @@ export class StillPointController extends BaseScriptComponent {
         return nd
       }
       this.teacherDwell = check(
-        this.courtyardTeacherMain,
+        this.courtyardHeadAnchor ?? this.courtyardTeacherMain,
         this.courtyardHeadDelta,
         this.teacherDwell,
         this.teacherCooldownUntil,
         "courtyard",
       )
       this.cafeTeacherDwell = check(
-        this.cafeteriaTeacherMain,
+        this.cafeteriaHeadAnchor ?? this.cafeteriaTeacherMain,
         this.cafeteriaHeadDelta,
         this.cafeTeacherDwell,
         this.cafeTeacherCooldownUntil,

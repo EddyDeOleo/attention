@@ -64,7 +64,8 @@ for img in list(bpy.data.images):
 bpy.ops.wm.save_as_mainfile(filepath=BLEND_OUT)
 bpy.ops.export_scene.gltf(
     filepath=GLB_OUT, export_format="GLB", export_yup=True,
-    export_apply=True, export_cameras=False, export_lights=False,
+    export_apply=False, export_cameras=False, export_lights=False,
     export_materials="EXPORT", export_image_format="JPEG",
-    export_image_quality=60)
+    export_image_quality=60,
+    export_animations=True, export_animation_mode="ACTIONS", export_force_sampling=True)
 print("FIXPACK2_DONE", flush=True)
