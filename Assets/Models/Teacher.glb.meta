@@ -1,61 +1,61 @@
 - !<AssetImportMetadata/59993aa5-3929-4ecc-a27d-07492d7a179c>
   ImportedAssetIds:
-    .hidden/EyeIris_Dark: !<reference> faf84abb-8b80-4209-b7db-75a407eddf39
-    02e13ec31ac107f3: !<reference> a1d3a3fd-1f4e-4e17-83df-a14b4411cb88
+    .hidden/EyeTexMat: !<reference> 0ac469d8-7248-4996-b233-cb6f50f2114a
+    02e13ec31ac107f3: !<reference> d7ecb709-bf14-4cd7-99c3-61fc7a31c480
     0d55e14f9f0f39ab: !<reference> 4573e8b8-0e05-4919-b48a-a0e4d51dbafd
-    0df648b6ffdebd1b: !<reference> f5a40958-9177-4b06-9236-cfd78f5a500d
+    0df648b6ffdebd1b: !<reference> 9d09644c-d2b0-4814-b94d-7b44d4cee669
     129f01ebf2ff08b7: !<reference> d35a6cd8-36b5-4685-8462-db31c48744cd
-    13e0e35f8c112591: !<reference> 4adfde79-38e8-43b6-b588-3bf9b5152637
-    16a14cfb10f1689b: !<reference> 16a1aa8f-784f-4eda-81a8-42ae55a35dec
-    1cb73d99d6439ad6: !<reference> a010977d-44e5-47b1-b886-92c9f9464293
-    1cfd03970b915719: !<reference> 9eaf2df3-43e1-4001-ba85-3dbf46bd9f16
-    1f510f702ee2f51b: !<reference> 4aa4d953-d607-4286-af71-3c6d95857a38
-    260617a505989150: !<reference> 155463b7-8862-43b4-92c8-9310527524fb
+    13e0e35f8c112591: !<reference> 47fa06bb-8a2e-43f7-b9fa-7ead878ca354
+    16a14cfb10f1689b: !<reference> a0045009-edeb-4715-b843-30832daab999
+    1cb73d99d6439ad6: !<reference> 51f4a284-0b93-440c-8f8e-9bead9f933e0
+    1cfd03970b915719: !<reference> 3858ad5a-7f11-4b4f-a651-a7c2b912a2bd
+    1f510f702ee2f51b: !<reference> fc099b41-cd93-433d-9d53-8eb8098ea2de
+    260617a505989150: !<reference> 39510cb1-4e3f-4d94-99b2-176fe9da596b
     26ba073d67b9d0dd: !<reference> d082c2ff-298d-4622-b562-fbc13bba9ced
-    2d61711c2a120ff8: !<reference> 3ccf8a80-83e7-44a0-972d-6cd25d83abf8
-    34a69c9d01c00d5f: !<reference> 86bb4e35-31b1-496f-81ce-0a09a11e9cc0
-    37ab00d1499060df: !<reference> 2a9081bd-7d34-4876-bb74-e1f174fc0a96
-    401929aca36302e1: !<reference> 39ed133e-3807-401f-9f66-1cd9cbb3b485
-    419bd0c6d3fc8395: !<reference> a27efab1-92c8-4dc0-8a48-d4c778f2dc53
-    42ffac61286c58e6: !<reference> b3decf1a-3155-43fe-b1ec-d6d35f58dbe4
+    2d61711c2a120ff8: !<reference> 15b917f3-46d0-4378-9dae-db85df1a226e
+    34a69c9d01c00d5f: !<reference> 545d6f3f-544d-48c0-994c-4f75a3f1dddc
+    37ab00d1499060df: !<reference> 4b1a3ddb-4bc8-4e82-bb41-bb04d0e835a7
+    401929aca36302e1: !<reference> d74e5493-1d12-44f2-8f56-a4cb26452a1c
+    419bd0c6d3fc8395: !<reference> 36a353cb-5b76-4ea2-8b53-04549b484897
+    42ffac61286c58e6: !<reference> 70fb5af5-a4fa-4bd7-8732-7820169aa0ca
     47a4b1590eec7fda: !<reference> 22ddd633-c780-401e-8d74-cd0a5d9be3be
-    53df76abe488f3f0: !<reference> 45d840ee-6f4b-48ef-ace9-0a2126734fc4
-    5a920f7cb4e78212: !<reference> 7ce48bbb-d48b-46b1-a882-4f1b6c69a789
-    5b44c32690b198fb: !<reference> c22abc78-b1c8-4a59-8087-96f3410342fa
-    5ba5bc179e6e3a9a: !<reference> ffd08f81-41af-4c11-b789-fb32bc9ea767
-    5c6953fd5da2a8d2: !<reference> 68a377b9-14b2-44f6-9869-4a99ce5f5c0b
-    5dc736528dc64e52: !<reference> 116a7888-c7b9-43a4-95d6-8b9aeff8cb53
-    61cbaa93f5892400: !<reference> da46c95d-c908-42ee-8cb8-31b4f34b3f97
+    53df76abe488f3f0: !<reference> 3cd11317-e131-4a2e-840c-131aa8480374
+    5a920f7cb4e78212: !<reference> 83f9bf88-8ef8-40f5-acb6-5d0c21f2205e
+    5b44c32690b198fb: !<reference> dfd81bec-08bc-4be5-a5e3-41b69f9747a3
+    5ba5bc179e6e3a9a: !<reference> 60cb72c0-5153-4926-b61b-900ef56b7c74
+    5c6953fd5da2a8d2: !<reference> b42940a7-24b8-4508-a225-7d6edf854d0c
+    5dc736528dc64e52: !<reference> f2226a4b-0e90-40a3-9e26-67ed5472d5a1
+    61cbaa93f5892400: !<reference> 7400affe-45fc-471e-a952-dccfafac84be
     657c264db4d38ac9: !<reference> 33f6f536-224e-44a3-94c4-59aad869a200
-    695068502eecb86d: !<reference> 9382f91a-dd51-4b3c-9378-5933f92f96b2
+    695068502eecb86d: !<reference> 096f9b2d-17a0-462c-8a53-20292dc17864
     69a1d58222f2bfdf: !<reference> 7f7a5841-9bcd-42e9-b060-9a21ec7c66c1
-    6abe637157b73e11: !<reference> 44f0783d-479b-476c-924d-43be08665419
-    741bea687b55ff2e: !<reference> 7984a55e-c492-4412-86eb-23980a697336
+    6abe637157b73e11: !<reference> 93b10ecd-0186-43c3-bc0d-2d59c9a58466
+    741bea687b55ff2e: !<reference> 4e865308-a5c2-42a4-9040-7e3c306355ee
     75a53753298edc72: !<reference> 19748503-3fef-497e-98f6-7d590055d8ce
-    760792ab42acc675: !<reference> e4407c32-46b8-4cb8-977b-fb8dcb6063de
-    7afeca9c489a71b3: !<reference> 48df9ec5-131d-4fa3-a5c3-ea01807dbede
-    7da27c010677ca12: !<reference> 2341fa81-1f83-468a-9164-a4a08e3e6489
-    7eacd2275e9dda30: !<reference> f3617887-330c-41fb-b75a-dfaf4d503fee
-    800118a4fdaba72c: !<reference> 1aa53315-b4a1-4788-92ea-dbd7c20ff209
-    85e274b3d6e97b11: !<reference> 4477f32c-2a5a-49b7-908a-c807128fb8ac
+    760792ab42acc675: !<reference> 1ed52ae4-9159-4f4e-9948-4f4e8891a292
+    7afeca9c489a71b3: !<reference> 2034a5c8-49bc-4e34-b374-cc926457ca05
+    7da27c010677ca12: !<reference> 35675689-3ecd-4440-b9f1-e68addce97d2
+    7eacd2275e9dda30: !<reference> 1ec299ad-9d6a-414a-b821-d6000660733a
+    800118a4fdaba72c: !<reference> c3c58c8e-6698-4385-b487-3ce37af5df21
+    85e274b3d6e97b11: !<reference> 70b3f72b-df4b-42b9-851c-e406e3b7fcf5
     88ab437fd121cc69: !<reference> 03d61e92-3e9a-4dad-ad73-27e4ae25a4df
-    89671e5f5e408298: !<reference> 1b0784e0-76c1-4923-891b-15ad530deb0a
-    89f7419ea6890a13: !<reference> db5d0664-9e2c-4604-b959-b26be6cbe147
-    8c0abfe7232ecda7: !<reference> ebc13d54-0fe9-47f3-9731-7955d3f0bf60
-    8c3cd5b4c8ac2e73: !<reference> 783ebdf8-1df8-4842-8d4e-82caef331864
-    975e0fc67c62dcca: !<reference> 056f6000-85fb-450c-a8df-9f012d0549e8
-    9b8961eb5e8edda1: !<reference> 7db71c22-086d-4ff8-9f28-687bb2d006a3
-    9e8709395a7e16b1: !<reference> 2f52edf0-5368-4d58-90f7-17ac4b8fb08c
-    9fb822472c4b9f61: !<reference> 73d89b47-361c-42b5-a893-3db29bc5ce72
-    Animations/CafeTeacher_Idle2: !<reference> 73bfb085-8717-4d85-9d6e-24c82bfd8b5c
-    Animations/CafeTeacher_Talk2: !<reference> 276ac6aa-fd26-4ec0-b89b-9509813772f6
-    Animations/S1_Eat: !<reference> 3ca63447-05b6-405f-bcd0-ec9b15f425a7
-    Animations/S2_Eat: !<reference> cadb6f84-07eb-4b96-830c-7c9cf8f5e597
-    Animations/S3_Eat: !<reference> f032b22d-1b5e-40f9-8cac-115d6499d329
-    Animations/Teacher_Idle2: !<reference> 7b1c70f2-ca06-41a6-ae8a-85ea4a853c6b
-    Animations/Teacher_Talk2: !<reference> fe593e90-9485-491c-abc1-78953514c244
-    Materials/EyeIris_Dark: !<reference> af77eab4-14c0-4499-b936-9d4588e0614d
-    Materials/EyeIris_Dark|EyeIris_Dark|GraphPassInfo: !<reference> 25e3f8ac-8a23-4a31-8177-495b8665a5fe
+    89671e5f5e408298: !<reference> 910c3262-4544-4378-9214-bc90fd5b5810
+    89f7419ea6890a13: !<reference> eb6c1cf5-4c25-4efa-999c-a06caa05d7c4
+    8c0abfe7232ecda7: !<reference> 2c5663fb-aafb-4441-9edb-05e404db9460
+    8c3cd5b4c8ac2e73: !<reference> 8f988378-6e42-4662-8d96-7790a3c4cf9a
+    975e0fc67c62dcca: !<reference> 8ed31307-a2ad-41b8-89c7-f3e6658568a6
+    9b8961eb5e8edda1: !<reference> 21e17ca3-e017-4efc-bf59-657e7d32a6f7
+    9e8709395a7e16b1: !<reference> 8612cea1-86ac-4bf0-8871-008d76eacd18
+    9fb822472c4b9f61: !<reference> e4ae1823-7a43-4abb-ba32-a05eee9aef81
+    Animations/CafeTeacher_Idle2: !<reference> 83e36a18-b554-4d3a-acb5-23a93b3fce68
+    Animations/CafeTeacher_Talk2: !<reference> 51a43dc0-4d07-4ea0-b37a-444a1c50945b
+    Animations/Cafeteria_Student_S1_EatSmooth: !<reference> 0967eb87-6207-481b-9e39-ddda471c21dd
+    Animations/Cafeteria_Student_S2_EatSmooth: !<reference> 10f6c926-4cb5-4847-8a60-95c0db5b4c16
+    Animations/Cafeteria_Student_S3_EatSmooth: !<reference> 2bc83f10-5bc8-40e5-8793-a6730ff1a1ab
+    Animations/Teacher_Idle2: !<reference> 14cda4d6-7205-4bd8-a1fd-b59cd7a42781
+    Animations/Teacher_Talk2: !<reference> 16169dcd-63ab-4aa5-8268-81cf477161f9
+    Materials/EyeTexMat: !<reference> 09cd82ad-d1a5-4142-98bf-040b29bf9cd8
+    Materials/EyeTexMat|EyeTexMat|GraphPassInfo: !<reference> 76b7b7a4-fe5d-47c7-a988-e69d2b916952
     Materials/FlatSkin_9C6B43: !<reference> fd67538d-2c7c-4680-8ec9-89f24bbe6063
     Materials/FlatSkin_9C6B43|FlatSkin_9C6B43|GraphPassInfo: !<reference> 356fad4e-1ad4-44bd-bafc-684090a09d06
     Materials/Human.short02.001: !<reference> 9a2020eb-30bb-443d-b599-c54551ca3f15
@@ -73,30 +73,31 @@
     Meshes/shoes03.003: !<reference> aeff640a-3cbf-4e5e-87c7-338c868671b1
     Meshes/short02.001: !<reference> 8156c236-5487-45c5-9be2-c65b543594ca
     Scene: !<reference> f0837d0e-89e2-4c38-8d5c-1752a0f8f957
+    Textures/EyeTexture: !<reference> e51e834a-9943-45c5-a2e9-97454abc850b
     Textures/short02_diffuse_s512: !<reference> e27b9dcf-eecd-47a7-9c11-a4208dbaa26d
-    a33719446e59ae40: !<reference> 7661fb07-62cf-40c3-ae60-722b773b086e
-    a53102f1b4035c55: !<reference> 33ee4b00-2c80-4009-9c9d-26dd627e766b
-    adc3b89fa6b5b595: !<reference> 6f214f32-70f8-4f31-9dbe-37e66c9ff5d0
-    b11d948fd66f6208: !<reference> e6ba899c-fa5e-4c6f-9d09-9c2d9a662f2b
-    b13511dedbd33362: !<reference> c5b801de-bd5a-47eb-a4da-e015793440f6
+    a33719446e59ae40: !<reference> 145e2bae-a19a-4969-9b74-cba3b66f5006
+    a53102f1b4035c55: !<reference> 035fae25-c6aa-4086-8bee-b1ea23e3686d
+    adc3b89fa6b5b595: !<reference> 2d1e8e31-8a57-40a8-a821-c4505d8a796b
+    b11d948fd66f6208: !<reference> 0cbef018-fc91-4d30-99fd-c6f3309f2d31
+    b13511dedbd33362: !<reference> 572b3986-122d-4d54-bca6-43236635de1e
     b200893e6d8ea098: !<reference> 7bdbc4b6-97e3-4043-872b-c143f5a3e3c9
     b653e0ddedb30228: !<reference> 7d751c5f-f2c6-43b9-b924-9b6deb8aa404
-    b6aa725b63895624: !<reference> cab8ac20-1f84-4b94-9550-2b1ec899d50b
-    b82427e8bd3df8df: !<reference> d1edfba7-7c77-425d-875a-7b659e9549cb
+    b6aa725b63895624: !<reference> c5472c88-d619-4c60-b3e5-3fb1597b80ca
+    b82427e8bd3df8df: !<reference> 7bc8f511-6056-4b0e-b487-60e7a67a594c
     bba08d1ed4bee02e: !<reference> a975bc66-0bee-45de-bc5e-0af7f35888c0
-    bcb41d725933fe6f: !<reference> 45a52a21-8ba1-4e12-b9a0-3418fd28aa3e
+    bcb41d725933fe6f: !<reference> bba5ddfa-c7af-43c2-9380-0472de9e47b4
     c87ea7cf91afb7de: !<reference> 8ae5556a-2068-44ec-aa6d-ce80423b901e
-    c88ee3670319cef7: !<reference> 03c4e0e1-6655-4b91-9a49-b0303a55f5e9
-    cfc3999f423112bd: !<reference> 3309d3d5-abd8-4b7c-9689-8b06644eb79e
+    c88ee3670319cef7: !<reference> 7063c281-2a00-4f38-86e0-033f485e53cd
+    cfc3999f423112bd: !<reference> b540a8d4-8d6f-4ea4-9ebe-154c2c762f9e
     d5b4fe921da982ac: !<reference> 00df610e-d824-4204-8e6c-9b1dde6ac547
-    d9e387350c02e69d: !<reference> 1683aa7c-1328-4619-be95-4d7acb615865
-    da7509b7f69db272: !<reference> 08498a0a-b096-4cad-b215-68f6b3d0b7f4
-    dae58320e6442cc6: !<reference> be328060-bb0d-4421-b8f5-47ee9f2f7c2a
-    dddf536eb288c00d: !<reference> 11df587d-0c24-4f1d-bcc3-fc2db401ef82
-    e7663dcd10151848: !<reference> 2cf89c27-169a-4ce3-9f48-73cce0b9ecbd
-    e92d56b98b18334a: !<reference> 37ab9fff-c9d5-4fe8-8a36-2dcd0d5dccfb
-    e9899e29da88add6: !<reference> 6efb77a8-cd9a-4030-9338-63ea5387a16f
-    ef0da009787228ad: !<reference> ab59ce71-6ba6-40b8-bce8-6f4032a57502
+    d9e387350c02e69d: !<reference> a2ec14f8-cb0d-40d5-a389-45312ab001a2
+    da7509b7f69db272: !<reference> e6c50466-c7b4-4797-b829-fea0dbd36d43
+    dae58320e6442cc6: !<reference> 78777754-72c4-49e4-84fa-15367876797a
+    dddf536eb288c00d: !<reference> fbd9c221-de0a-4df5-95dd-db6b27d44a97
+    e7663dcd10151848: !<reference> 23febaba-a668-4422-a070-d295cb084917
+    e92d56b98b18334a: !<reference> e6d27376-c2f7-4aab-9504-0617be4cb93b
+    e9899e29da88add6: !<reference> 326fba9b-3f7e-4a4a-a370-3d14f22ef193
+    ef0da009787228ad: !<reference> 0dae48a7-62fe-451e-b814-ed97fcd701c6
   ImporterName: GltfImporter
   PrimaryAsset: !<reference> f0837d0e-89e2-4c38-8d5c-1752a0f8f957
   PackageType: LegacyPackage

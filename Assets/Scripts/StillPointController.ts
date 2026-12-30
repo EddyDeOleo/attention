@@ -601,6 +601,11 @@ export class StillPointController extends BaseScriptComponent {
 
   private findClipName(player: AnimationPlayer, prefix: string): string | null {
     const clips = player.clips
+    // prefer this character's own clip (name starts with prefix) over
+    // another character's clip on the same imported player
+    for (let i = 0; i < clips.length; i++) {
+      if (clips[i].name.indexOf(prefix) === 0) return clips[i].name
+    }
     for (let i = 0; i < clips.length; i++) {
       if (clips[i].name.indexOf(prefix) >= 0) return clips[i].name
     }
@@ -617,7 +622,9 @@ export class StillPointController extends BaseScriptComponent {
       try {
         c.playbackMode = PlaybackMode.Loop
       } catch (e) { /* default is Loop */ }
-      if (c.name !== target && player.getClipIsPlaying(c.name)) {
+      if (c.name !== target) {
+        // imported GLB players autoplay every clip; stopClip must be
+        // unconditional or all clips blend together and cancel out
         player.stopClip(c.name)
       }
     }
@@ -633,15 +640,19 @@ export class StillPointController extends BaseScriptComponent {
       "Cafeteria_Student_S3",
     ]
     this.seatedPlayers = []
+    const seatedTokens: string[] = []
     for (let i = 0; i < seatedNames.length; i++) {
       const main = findInScene(seatedNames[i])
       const p = this.findAnimPlayer(main)
-      if (p) this.seatedPlayers.push(p)
+      if (p) {
+        this.seatedPlayers.push(p)
+        seatedTokens.push(seatedNames[i])
+      }
     }
-    if (this.courtyardPlayer) this.setAnim(this.courtyardPlayer, "Idle")
-    if (this.cafeteriaPlayer) this.setAnim(this.cafeteriaPlayer, "Idle")
+    if (this.courtyardPlayer) this.setAnim(this.courtyardPlayer, "Teacher_Idle")
+    if (this.cafeteriaPlayer) this.setAnim(this.cafeteriaPlayer, "CafeTeacher_Idle")
     for (let i = 0; i < this.seatedPlayers.length; i++) {
-      this.setAnim(this.seatedPlayers[i], "Eat")
+      this.setAnim(this.seatedPlayers[i], seatedTokens[i])
     }
     const nc = (p: AnimationPlayer | null) =>
       p ? p.clips.length : 0
@@ -651,6 +662,17 @@ export class StillPointController extends BaseScriptComponent {
       " seated=" + this.seatedPlayers.length +
       " clips=" + nc(this.courtyardPlayer) + "/" + nc(this.cafeteriaPlayer),
     )
+    for (let i = 0; i < this.seatedPlayers.length; i++) {
+      const sp = this.seatedPlayers[i]
+      const names: string[] = []
+      for (let j = 0; j < sp.clips.length; j++) names.push(sp.clips[j].name)
+      const tgt = this.findClipName(sp, seatedTokens[i])
+      this.log(
+        "seated" + i + " token=" + seatedTokens[i] + " target=" + tgt +
+        " playing=" + (tgt ? sp.getClipIsPlaying(tgt) : false) +
+        " clips=" + names.join("|"),
+      )
+    }
   }
 
   speakHook(text: string): void {
@@ -661,7 +683,7 @@ export class StillPointController extends BaseScriptComponent {
   interactTeacher(id: string): void {
     this.setAnim(
       id === "courtyard" ? this.courtyardPlayer : this.cafeteriaPlayer,
-      "Talk",
+      id === "courtyard" ? "Teacher_Talk" : "CafeTeacher_Talk",
     )
     if (id === "courtyard") {
       if (this.teacherCardCourtyard) {
@@ -706,7 +728,7 @@ export class StillPointController extends BaseScriptComponent {
     ) {
       this.teacherCardCourtyard.enabled = false
       this.teacherCardHideAt = -1
-      this.setAnim(this.courtyardPlayer, "Idle")
+      this.setAnim(this.courtyardPlayer, "Teacher_Idle")
     }
     if (
       this.teacherCardCafeteria &&
@@ -716,7 +738,7 @@ export class StillPointController extends BaseScriptComponent {
     ) {
       this.teacherCardCafeteria.enabled = false
       this.cafeCardHideAt = -1
-      this.setAnim(this.cafeteriaPlayer, "Idle")
+      this.setAnim(this.cafeteriaPlayer, "CafeTeacher_Idle")
     }
     const cam = this.getCamera()
     if (cam) {
